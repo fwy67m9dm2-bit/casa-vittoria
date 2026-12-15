@@ -1,0 +1,269 @@
+<title>Blackline Automotive</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Site vitrine d'un garage indépendant fictif spécialisé en mécanique allemande, Blackline Automotive. Tarifs en tableau, exemple d'ordre de réparation, équipe, horaires et formulaire de rendez-vous de démonstration. Style papier et encre noire. Projet de démonstration du portfolio NOTTURA.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Concept : un document d'atelier. Fond papier, encre noire, marge gauche qui nomme chaque section, un seul rouge. */
+:root {
+  --paper: #ebe9e3;
+  --paper-2: #f6f5f1;
+  --ink: #131312;
+  --mute: #5f5d57;
+  --red: #b8341d;
+  --plate: #1f3a8f;
+  --sans: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --mono: "IBM Plex Mono", "Courier New", monospace;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.6; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.wrap { width: 100%; max-width: 1140px; margin: 0 auto;
+  padding-left: max(20px, env(safe-area-inset-left, 0px));
+  padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-weight: 700; font-stretch: 108%; letter-spacing: -.02em; line-height: 1.05; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+
+.demo { background: var(--ink); color: var(--paper); font-family: var(--mono); font-size: .76rem; padding: 7px 0; }
+.demo .wrap { padding-block: 7px; }
+.demo { padding: 0; }
+
+header.top { border-bottom: 2px solid var(--ink); }
+header.top .wrap { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; padding-block: 22px; }
+.brand { font-size: 1.7rem; font-weight: 800; font-stretch: 112%; letter-spacing: -.03em; text-decoration: none; }
+.brand span { font-weight: 400; font-stretch: 100%; }
+header.top nav { display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: .95rem; }
+header.top nav a { text-decoration: none; }
+header.top nav a:hover { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; }
+
+.hero { padding-block: clamp(48px, 9vw, 110px) clamp(40px, 7vw, 80px); }
+.hero h1 { font-size: clamp(2.9rem, 9.2vw, 7.2rem); max-width: 11em; }
+.hero h1 em { font-style: normal; color: var(--red); }
+.hero-bottom { display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; margin-top: clamp(32px, 6vw, 64px); align-items: end; }
+.hero-bottom > * { min-width: 0; }
+.hero-bottom p { max-width: 32em; font-size: 1.1rem; }
+.hero-bottom p + p { margin-top: 12px; color: var(--mute); font-size: 1rem; }
+.plate { justify-self: end; display: inline-flex; border: 3px solid var(--ink); border-radius: 9px; overflow: hidden; background: var(--paper-2); max-width: 100%; }
+.plate i { background: var(--plate); color: #fff; font-style: normal; font-size: .7rem; font-weight: 700; padding: 8px 10px; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; line-height: 1.1; }
+.plate b { font-size: clamp(1.7rem, 6vw, 3rem); font-weight: 700; font-stretch: 100%; letter-spacing: .06em; padding: 6px 18px; white-space: nowrap; }
+
+.row { display: grid; grid-template-columns: 200px 1fr; gap: 20px 48px; padding-block: clamp(44px, 7vw, 84px); border-top: 2px solid var(--ink); }
+.row > * { min-width: 0; }
+.rail { font-family: var(--mono); font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; padding-top: 6px; }
+.rail small { display: block; text-transform: none; letter-spacing: 0; color: var(--mute); margin-top: 6px; font-size: .78rem; }
+.row h2 { font-size: clamp(1.9rem, 4.6vw, 3rem); margin-bottom: 14px; max-width: 16em; }
+.lede { max-width: 36em; color: var(--mute); margin-bottom: 30px; }
+
+table.tarif { width: 100%; border-collapse: collapse; font-size: 1rem; }
+.scroll { overflow-x: auto; }
+.tarif th { text-align: left; font-family: var(--mono); font-weight: 500; font-size: .74rem; text-transform: uppercase; letter-spacing: .08em; color: var(--mute); padding: 0 12px 10px 0; border-bottom: 2px solid var(--ink); white-space: nowrap; }
+.tarif td { padding: 14px 12px 14px 0; border-bottom: 1px solid rgba(19,19,18,.22); vertical-align: top; }
+.tarif td:nth-child(2) { font-family: var(--mono); font-size: .9rem; color: var(--mute); white-space: nowrap; }
+.tarif td:last-child, .tarif th:last-child { text-align: right; padding-right: 0; font-family: var(--mono); font-weight: 500; white-space: nowrap; }
+.tarif td small { display: block; color: var(--mute); font-size: .88rem; margin-top: 2px; }
+.foot { font-size: .88rem; color: var(--mute); margin-top: 18px; }
+
+.black { background: var(--ink); color: var(--paper); }
+.black .row { border-top-color: var(--paper); }
+.black .rail small, .black .lede { color: #b4b2aa; }
+.ticket { background: var(--paper-2); color: var(--ink); font-family: var(--mono); font-size: .88rem; max-width: 560px; padding: 26px 26px 22px; border-radius: 2px;
+  background-image: radial-gradient(circle at 8px 0, var(--ink) 6px, transparent 6.5px); background-size: 20px 12px; background-repeat: repeat-x; background-position: 0 -6px; }
+.ticket h3 { font-family: var(--mono); font-weight: 500; font-stretch: 100%; letter-spacing: 0; font-size: .95rem; text-transform: uppercase; padding-top: 6px; }
+.ticket .meta { display: grid; grid-template-columns: auto 1fr; gap: 2px 14px; margin: 14px 0 16px; color: var(--mute); }
+.ticket .meta b { font-weight: 400; color: var(--ink); text-align: right; min-width: 0; overflow-wrap: anywhere; }
+.ticket table { width: 100%; border-collapse: collapse; }
+.ticket td { padding: 6px 0; border-top: 1px dashed rgba(19,19,18,.4); vertical-align: top; }
+.ticket td:last-child { text-align: right; white-space: nowrap; padding-left: 14px; }
+.ticket tr.t td { border-top: 2px solid var(--ink); font-weight: 500; }
+.ticket .ok { margin-top: 16px; padding-top: 12px; border-top: 1px dashed rgba(19,19,18,.4); color: var(--mute); }
+.ticket .ok b { color: var(--red); font-weight: 500; }
+.aside { max-width: 30em; }
+.aside p + p { margin-top: 14px; }
+.ticket-wrap { display: grid; grid-template-columns: minmax(0, 560px) minmax(0, 1fr); gap: 40px; align-items: start; }
+
+.team { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.team > * { min-width: 0; }
+.team h3 { font-size: 1.35rem; margin-bottom: 4px; }
+.team .role { font-family: var(--mono); font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--red); margin-bottom: 10px; }
+.team p { color: var(--mute); font-size: .98rem; }
+
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.contact-grid > * { min-width: 0; }
+table.h { border-collapse: collapse; width: 100%; max-width: 380px; font-size: .98rem; }
+.h td { padding: 7px 0; border-bottom: 1px solid rgba(19,19,18,.22); }
+.h td:last-child { text-align: right; font-family: var(--mono); font-size: .9rem; }
+.addr { margin-top: 22px; }
+.addr p + p { margin-top: 4px; }
+form { display: grid; gap: 16px; }
+label { display: grid; gap: 6px; font-family: var(--mono); font-size: .76rem; text-transform: uppercase; letter-spacing: .08em; }
+input, select { width: 100%; font: inherit; font-family: var(--sans); font-size: 1rem; text-transform: none; letter-spacing: 0; background: var(--paper-2); color: var(--ink); border: 2px solid var(--ink); border-radius: 0; padding: 11px 12px; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.two > * { min-width: 0; }
+button { font: inherit; font-weight: 700; font-size: 1rem; background: var(--ink); color: var(--paper); border: 2px solid var(--ink); padding: 14px 24px; cursor: pointer; justify-self: start; }
+button:hover { background: var(--red); border-color: var(--red); }
+.msg { min-height: 1.6em; font-size: .95rem; }
+
+footer { border-top: 2px solid var(--ink); padding-block: 30px; font-size: .88rem; color: var(--mute); }
+footer p + p { margin-top: 3px; }
+
+@media (max-width: 860px) {
+  .row { grid-template-columns: 1fr; gap: 12px; }
+  .ticket-wrap, .team, .contact-grid, .hero-bottom { grid-template-columns: 1fr; }
+  .plate { justify-self: start; }
+  .team { gap: 26px; }
+}
+@media (max-width: 480px) { .two { grid-template-columns: 1fr; } .ticket { padding: 22px 16px 18px; } }
+</style>
+
+<div class="demo"><div class="wrap">Projet de démonstration : garage fictif créé par NOTTURA. Aucun rendez-vous réel.</div></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#haut">Blackline <span>Automotive</span></a>
+    <nav>
+      <a href="#tarifs">Tarifs</a>
+      <a href="#ordre">Votre facture</a>
+      <a href="#equipe">L'équipe</a>
+      <a href="#rdv">Rendez-vous</a>
+    </nav>
+  </div>
+</header>
+
+<main id="haut">
+  <div class="wrap hero">
+    <h1>Mécanique allemande, <em>sans surprise</em> sur la facture.</h1>
+    <div class="hero-bottom">
+      <div>
+        <p>Blackline est un atelier indépendant de six postes, spécialisé Audi, BMW, Mercedes, Volkswagen et Porsche. Nous réparons, entretenons et réglons. Nous ne vendons pas de voitures.</p>
+        <p>Avant de changer une pièce, nous vous appelons. Chaque devis est chiffré par écrit avant de toucher à votre voiture.</p>
+      </div>
+      <div class="plate" role="img" aria-label="Plaque d'immatriculation BL-024-NE"><i>F</i><b>BL-024-NE</b></div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <section class="row" id="tarifs">
+      <div class="rail">Tarifs<small>TTC, pièces courantes comprises quand c'est indiqué</small></div>
+      <div>
+        <h2>Ce que ça coûte, avant de venir.</h2>
+        <p class="lede">Les prix ci-dessous valent pour une voiture de la gamme courante. Pour un moteur ou un modèle particulier, nous confirmons par téléphone avant le rendez-vous.</p>
+        <div class="scroll">
+          <table class="tarif">
+            <thead><tr><th>Prestation</th><th>Durée</th><th>Prix</th></tr></thead>
+            <tbody>
+              <tr><td>Vidange et filtre à huile<small>Huile 5W-30 incluse, jusqu'à 5 litres</small></td><td>1 h</td><td>129 €</td></tr>
+              <tr><td>Révision selon carnet constructeur<small>Filtres et contrôle de 40 points</small></td><td>3 h</td><td>dès 290 €</td></tr>
+              <tr><td>Diagnostic électronique<small>Rapport écrit remis le jour même</small></td><td>45 min</td><td>79 €</td></tr>
+              <tr><td>Plaquettes avant et contrôle des disques<small>Main d'œuvre comprise</small></td><td>2 h</td><td>dès 220 €</td></tr>
+              <tr><td>Géométrie et parallélisme</td><td>1 h</td><td>89 €</td></tr>
+              <tr><td>Recharge de climatisation<small>Avec recherche de fuite</small></td><td>1 h 30</td><td>119 €</td></tr>
+              <tr><td>Préparation au contrôle technique</td><td>1 h</td><td>69 €</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="foot">Tarifs fictifs, donnés à titre d'exemple pour ce projet de démonstration.</p>
+      </div>
+    </section>
+  </div>
+
+  <div class="black" id="ordre">
+    <div class="wrap">
+      <section class="row">
+        <div class="rail">Votre facture<small>Exemple réel d'ordre de réparation</small></div>
+        <div class="ticket-wrap">
+          <div class="ticket" role="group" aria-label="Exemple d'ordre de réparation">
+            <h3>Ordre de réparation n° 2417</h3>
+            <div class="meta">
+              <span>Véhicule</span><b>Audi A4 Avant 2.0 TDI</b>
+              <span>Kilométrage</span><b>98 450 km</b>
+              <span>Immat.</span><b>AB-123-CD (fictive)</b>
+              <span>Motif</span><b>Bruit au freinage avant</b>
+            </div>
+            <table>
+              <tr><td>Main d'œuvre, 2 h 30 à 85 €</td><td>212,50</td></tr>
+              <tr><td>Plaquettes avant, le jeu</td><td>74,00</td></tr>
+              <tr><td>Disques avant, la paire</td><td>148,00</td></tr>
+              <tr><td>Liquide de frein DOT 4</td><td>18,00</td></tr>
+              <tr><td>Total HT</td><td>452,50</td></tr>
+              <tr><td>TVA 20 %</td><td>90,50</td></tr>
+              <tr class="t"><td>Total TTC, en euros</td><td>543,00</td></tr>
+            </table>
+            <p class="ok"><b>Validé par le client</b> par téléphone avant les travaux. Pièces remplacées remises sur demande.</p>
+          </div>
+          <div class="aside">
+            <h2>Voilà ce que vous recevez.</h2>
+            <p class="lede">Chaque ligne a un prix, une durée et une raison. Si le mécanicien trouve autre chose en démontant, il vous appelle. Rien ne s'ajoute sans votre accord.</p>
+            <p>Vous repartez avec la facture, les pièces usées si vous les voulez, et la date du prochain contrôle à prévoir.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <section class="row" id="equipe">
+      <div class="rail">L'équipe<small>Trois personnes à l'atelier, six postes</small></div>
+      <div>
+        <h2>Ceux qui ont les mains dans votre moteur.</h2>
+        <div class="team" style="margin-top:30px">
+          <div><h3>Marc Delorme</h3><div class="role">Chef d'atelier</div><p>Dix-neuf ans de métier, dont huit en concession Porsche. C'est lui qui vous rappelle pour le devis.</p></div>
+          <div><h3>Inès Bakri</h3><div class="role">Diagnostic électronique</div><p>Elle lit les calculateurs et retrouve la panne que le voyant ne dit pas. Elle écrit le rapport en français clair.</p></div>
+          <div><h3>Tom Reyes</h3><div class="role">Pneus et géométrie</div><p>Il règle les trains roulants au dixième de degré et fait les essais sur route après chaque freinage.</p></div>
+        </div>
+        <p class="foot">Personnes fictives, créées pour ce projet de démonstration.</p>
+      </div>
+    </section>
+
+    <section class="row" id="rdv">
+      <div class="rail">Rendez-vous<small>Réponse sous un jour ouvré</small></div>
+      <div class="contact-grid">
+        <div>
+          <h2>Un créneau pour votre voiture.</h2>
+          <table class="h" aria-label="Horaires">
+            <tr><td>Lundi à vendredi</td><td>8h00 – 18h30</td></tr>
+            <tr><td>Samedi</td><td>9h00 – 13h00</td></tr>
+            <tr><td>Dimanche</td><td>fermé</td></tr>
+          </table>
+          <div class="addr">
+            <p>8 rue de l'Atelier, adresse fictive</p>
+            <p>01 00 00 00 00 (numéro fictif)</p>
+            <p>contact@blackline-automotive.exemple</p>
+          </div>
+        </div>
+        <form id="rdvform" novalidate>
+          <label for="nom">Nom<input id="nom" name="nom" type="text" autocomplete="name"></label>
+          <label for="veh">Véhicule<input id="veh" name="veh" type="text" placeholder="Marque, modèle, année"></label>
+          <div class="two">
+            <label for="date">Date souhaitée<input id="date" name="date" type="date"></label>
+            <label for="svc">Prestation
+              <select id="svc" name="svc">
+                <option>Vidange</option><option>Révision</option><option>Diagnostic</option><option>Freinage</option><option>Géométrie</option><option>Climatisation</option><option>Contrôle technique</option>
+              </select>
+            </label>
+          </div>
+          <button type="submit">Envoyer la demande</button>
+          <p class="msg" id="msg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Blackline Automotive, garage fictif. Site de démonstration, aucune activité réelle.</p>
+    <p>Conçu par NOTTURA. Le digital, avec distinction.</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('rdvform').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var n = document.getElementById('nom').value.trim();
+  document.getElementById('msg').textContent =
+    'Merci' + (n ? ' ' + n : '') + '. Ceci est une démonstration : aucun rendez-vous n’a été enregistré.';
+});
+</script>
