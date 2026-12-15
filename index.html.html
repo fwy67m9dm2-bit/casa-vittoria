@@ -1,0 +1,279 @@
+<title>Casa Vittoria</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Site vitrine d'un restaurant italien haut de gamme fictif, Casa Vittoria. Page unique avec accueil, présentation, carte des plats et prix, galerie, contact et formulaire de réservation de démonstration. Fond sombre, crème et bronze. Projet de démonstration du portfolio NOTTURA.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap">
+<style>
+/* Concept : une seule colonne éditoriale, sombre, titres en grand serif crème, filets bronze, carte façon menu imprimé. */
+:root {
+  --bg: #0e0c0a;
+  --bg-2: #161310;
+  --bg-3: #1e1a15;
+  --cream: #f1e8d6;
+  --muted: #b3a78f;
+  --bronze: #b8844a;
+  --bronze-2: #d2a56a;
+  --line: rgba(184, 132, 74, .35);
+  --serif: "Cormorant Garamond", "Times New Roman", serif;
+  --sans: "Jost", "Helvetica Neue", Arial, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg); color: var(--cream);
+  font-family: var(--sans); font-weight: 300; font-size: 17px; line-height: 1.7;
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.wrap { width: 100%; max-width: 1080px; margin: 0 auto;
+  padding-left: max(20px, env(safe-area-inset-left, 0px));
+  padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--serif); font-weight: 500; margin: 0; text-wrap: balance; line-height: 1.1; }
+p { margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--bronze-2); outline-offset: 3px; }
+.eyebrow { font-size: .78rem; letter-spacing: .32em; text-transform: uppercase; color: var(--bronze-2); font-weight: 400; }
+
+.demo { background: var(--bronze); color: #1a1208; text-align: center; font-size: .82rem; letter-spacing: .06em; padding: 8px 0; font-weight: 500; }
+.demo .wrap { padding-block: 0; }
+
+nav { padding-block: 22px; border-bottom: 1px solid var(--line); background: var(--bg); }
+nav .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 28px; }
+.brand { font-family: var(--serif); font-size: 1.5rem; letter-spacing: .28em; text-decoration: none; font-weight: 500; }
+nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 26px; margin: 0; padding: 0; }
+nav ul a { text-decoration: none; font-size: .8rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+nav ul a:hover { color: var(--cream); }
+
+.hero { position: relative; overflow: hidden; padding-block: clamp(80px, 16vw, 170px); text-align: center;
+  background:
+    radial-gradient(ellipse 60% 55% at 50% 38%, rgba(184,132,74,.28), transparent 70%),
+    radial-gradient(ellipse 90% 70% at 50% 120%, #2a1d10, transparent 70%),
+    var(--bg); }
+.hero .eyebrow { margin-bottom: 26px; }
+.hero h1 { font-size: clamp(3.2rem, 13vw, 8rem); letter-spacing: .06em; font-weight: 400; }
+.hero h1 em { display: block; font-style: italic; color: var(--bronze-2); font-size: .36em; letter-spacing: .02em; margin-top: 14px; font-weight: 400; }
+.hero p.lead { max-width: 34em; margin: 30px auto 0; color: var(--muted); font-size: 1.08rem; }
+.btn { display: inline-block; margin-top: 38px; padding: 14px 34px; border: 1px solid var(--bronze); color: var(--cream); text-decoration: none; font-size: .8rem; letter-spacing: .26em; text-transform: uppercase; transition: background .25s, color .25s; background: transparent; font-family: var(--sans); cursor: pointer; }
+.btn:hover { background: var(--bronze); color: #1a1208; }
+.rule { width: 64px; height: 1px; background: var(--bronze); margin: 0 auto 28px; }
+
+section { padding-block: clamp(64px, 10vw, 120px); }
+.sec-head { text-align: center; margin-bottom: 56px; }
+.sec-head h2 { font-size: clamp(2.2rem, 6vw, 3.6rem); margin-top: 14px; }
+
+.about { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 80px); align-items: center; }
+.about > * { min-width: 0; }
+.about h2 { font-size: clamp(2.2rem, 5vw, 3.2rem); margin: 14px 0 22px; }
+.about p + p { margin-top: 16px; }
+.about p { color: var(--muted); }
+.facts { display: flex; flex-wrap: wrap; gap: 28px 40px; margin-top: 32px; padding-top: 26px; border-top: 1px solid var(--line); }
+.facts div { min-width: 0; }
+.facts b { display: block; font-family: var(--serif); font-size: 2rem; font-weight: 500; color: var(--cream); line-height: 1; }
+.facts span { font-size: .75rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+.portrait { aspect-ratio: 4 / 5; width: 100%; max-width: 100%; border: 1px solid var(--line); position: relative;
+  background: radial-gradient(circle at 50% 35%, rgba(210,165,106,.35), transparent 55%), linear-gradient(160deg, #2b2016, #120f0c 70%); display: flex; align-items: flex-end; padding: 22px; }
+.portrait::before { content: ""; position: absolute; inset: 12px; border: 1px solid rgba(184,132,74,.2); pointer-events: none; }
+.portrait span { font-family: var(--serif); font-style: italic; font-size: 1.15rem; color: var(--bronze-2); position: relative; }
+
+.menu { background: var(--bg-2); border-block: 1px solid var(--line); }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 56px clamp(32px, 7vw, 96px); }
+.cols > * { min-width: 0; }
+.cat h3 { font-size: 1.9rem; color: var(--bronze-2); font-style: italic; font-weight: 400; margin-bottom: 8px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.dish { padding-block: 18px; border-bottom: 1px dotted rgba(179,167,143,.25); }
+.dish .row { display: flex; align-items: baseline; gap: 12px; }
+.dish .name { font-family: var(--serif); font-size: 1.4rem; font-weight: 500; line-height: 1.2; }
+.dish .dots { flex: 1; min-width: 12px; border-bottom: 1px dotted rgba(179,167,143,.4); transform: translateY(-4px); }
+.dish .price { font-family: var(--serif); font-size: 1.35rem; color: var(--bronze-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.dish p { color: var(--muted); font-size: .95rem; margin-top: 4px; }
+.note { text-align: center; color: var(--muted); font-size: .88rem; margin-top: 48px; font-style: italic; }
+
+.gallery { display: grid; grid-template-columns: repeat(12, 1fr); grid-auto-rows: 110px; gap: 14px; }
+.tile { position: relative; border: 1px solid var(--line); overflow: hidden; display: flex; align-items: flex-end; padding: 16px; min-width: 0; }
+.tile span { position: relative; font-family: var(--serif); font-size: 1.2rem; font-style: italic; color: var(--cream); }
+.tile svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.tile svg * { fill: none; stroke: var(--bronze-2); stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; opacity: .8; }
+.tile svg .fl { fill: rgba(210,165,106,.35); }
+.tile::after { content: ""; position: absolute; inset: auto 0 0 0; height: 55%; background: linear-gradient(transparent, rgba(8,6,4,.75)); pointer-events: none; }
+.tile span { z-index: 1; }
+.t1 { grid-column: span 7; grid-row: span 3; background: radial-gradient(ellipse at 30% 30%, rgba(210,165,106,.45), transparent 60%), linear-gradient(135deg, #3a2a1a, #14100c); }
+.t2 { grid-column: span 5; grid-row: span 2; background: radial-gradient(circle at 70% 40%, rgba(160,60,40,.4), transparent 55%), linear-gradient(200deg, #2a1b14, #120d0a); }
+.t3 { grid-column: span 5; grid-row: span 2; background: radial-gradient(circle at 40% 60%, rgba(184,132,74,.35), transparent 55%), linear-gradient(20deg, #1f1a14, #0f0d0b); }
+.t4 { grid-column: span 4; grid-row: span 2; background: radial-gradient(circle at 50% 30%, rgba(241,232,214,.18), transparent 55%), linear-gradient(160deg, #262019, #100e0c); }
+.t5 { grid-column: span 4; grid-row: span 2; background: radial-gradient(circle at 60% 60%, rgba(210,165,106,.3), transparent 55%), linear-gradient(120deg, #33241a, #120e0b); }
+.t6 { grid-column: span 4; grid-row: span 2; background: radial-gradient(circle at 30% 40%, rgba(120,80,40,.5), transparent 60%), linear-gradient(220deg, #241a12, #0f0c0a); }
+.gnote { text-align: center; color: var(--muted); font-size: .88rem; margin-top: 22px; font-style: italic; }
+
+.contact { background: var(--bg-2); border-top: 1px solid var(--line); }
+.cgrid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 80px); }
+.cgrid > * { min-width: 0; }
+.info dl { margin: 0; display: grid; gap: 22px; }
+.info dt { font-size: .75rem; letter-spacing: .26em; text-transform: uppercase; color: var(--bronze-2); margin-bottom: 4px; }
+.info dd { margin: 0; color: var(--cream); }
+form { display: grid; gap: 18px; }
+label { font-size: .75rem; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); display: grid; gap: 8px; }
+input, select { width: 100%; background: var(--bg); color: var(--cream); border: 1px solid var(--line); padding: 13px 14px; font: inherit; font-size: 1rem; border-radius: 0; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.two > * { min-width: 0; }
+.ok { color: var(--bronze-2); font-style: italic; font-family: var(--serif); font-size: 1.15rem; min-height: 1.6em; }
+
+footer { padding-block: 44px; text-align: center; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
+footer .brand { display: block; font-size: 1.2rem; color: var(--cream); margin-bottom: 10px; }
+footer p + p { margin-top: 6px; }
+
+@media (max-width: 760px) {
+  .about, .cols, .cgrid { grid-template-columns: 1fr; }
+  .portrait { aspect-ratio: 4 / 3; }
+  .gallery { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 130px; }
+  .t1, .t2, .t3, .t4, .t5, .t6 { grid-column: span 1; grid-row: span 1; }
+  .t1 { grid-column: span 2; grid-row: span 2; }
+  nav .wrap { justify-content: center; }
+  .two { grid-template-columns: 1fr; }
+}
+</style>
+
+<div class="demo"><div class="wrap">Projet de démonstration &middot; Restaurant fictif créé par NOTTURA &middot; Aucune réservation réelle</div></div>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#accueil">CASA VITTORIA</a>
+    <ul>
+      <li><a href="#maison">La maison</a></li>
+      <li><a href="#carte">La carte</a></li>
+      <li><a href="#galerie">Galerie</a></li>
+      <li><a href="#contact">Réserver</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="accueil">
+  <div class="wrap">
+    <p class="eyebrow">Cucina italiana &middot; Dal 1987</p>
+    <h1>Casa Vittoria<em>La table italienne, à la lueur des bougies</em></h1>
+    <p class="lead">Une cuisine de tradition, des produits choisis chez des artisans de la botte, et un service qui prend son temps.</p>
+    <a class="btn" href="#contact">Réserver une table</a>
+  </div>
+</header>
+
+<section id="maison">
+  <div class="wrap about">
+    <div>
+      <p class="eyebrow">La maison</p>
+      <h2>Une adresse qui ralentit le temps</h2>
+      <p>Casa Vittoria est née de la cuisine d'une grand-mère toscane. Ici, les pâtes sont tirées chaque matin, les sauces mijotent des heures et le pain sort du four avant le service du soir.</p>
+      <p>La salle, sombre et chaleureuse, accueille quarante couverts autour de tables en noyer. Notre cave compte quatre-vingts références italiennes, du Piémont à la Sicile.</p>
+      <div class="facts">
+        <div><b>40</b><span>couverts</span></div>
+        <div><b>80</b><span>vins italiens</span></div>
+        <div><b>6 j/7</b><span>ouvert le soir</span></div>
+      </div>
+    </div>
+    <div class="portrait" role="img" aria-label="Illustration d'ambiance : la salle de Casa Vittoria, tons bronze et ombre">
+      <span>La salle, à l'heure dorée</span>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="carte">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rule"></div>
+      <p class="eyebrow">La carte</p>
+      <h2>Menu de la saison</h2>
+    </div>
+    <div class="cols">
+      <div class="cat">
+        <h3>Antipasti</h3>
+        <div class="dish"><div class="row"><span class="name">Burrata des Pouilles</span><span class="dots"></span><span class="price">16 €</span></div><p>Tomates anciennes, basilic, huile d'olive nouvelle.</p></div>
+        <div class="dish"><div class="row"><span class="name">Carpaccio de bœuf</span><span class="dots"></span><span class="price">18 €</span></div><p>Parmigiano 24 mois, roquette, citron de Amalfi.</p></div>
+        <div class="dish"><div class="row"><span class="name">Vitello tonnato</span><span class="dots"></span><span class="price">17 €</span></div><p>Veau rosé, crème de thon, câpres frites.</p></div>
+      </div>
+      <div class="cat">
+        <h3>Primi</h3>
+        <div class="dish"><div class="row"><span class="name">Tagliatelle al tartufo</span><span class="dots"></span><span class="price">28 €</span></div><p>Pâtes fraîches, beurre noisette, truffe noire.</p></div>
+        <div class="dish"><div class="row"><span class="name">Risotto au safran</span><span class="dots"></span><span class="price">24 €</span></div><p>Carnaroli, moelle de bœuf, feuille d'or.</p></div>
+        <div class="dish"><div class="row"><span class="name">Ravioli di ricotta</span><span class="dots"></span><span class="price">22 €</span></div><p>Ricotta, épinards, sauge, beurre citronné.</p></div>
+      </div>
+      <div class="cat">
+        <h3>Secondi</h3>
+        <div class="dish"><div class="row"><span class="name">Osso buco</span><span class="dots"></span><span class="price">34 €</span></div><p>Jarret de veau braisé, gremolata, polenta crémeuse.</p></div>
+        <div class="dish"><div class="row"><span class="name">Bar rôti</span><span class="dots"></span><span class="price">32 €</span></div><p>Fenouil confit, olives taggiasche, jus au vin blanc.</p></div>
+        <div class="dish"><div class="row"><span class="name">Filet de bœuf</span><span class="dots"></span><span class="price">38 €</span></div><p>Sauce au Barolo, pommes de terre au romarin.</p></div>
+      </div>
+      <div class="cat">
+        <h3>Dolci</h3>
+        <div class="dish"><div class="row"><span class="name">Tiramisù maison</span><span class="dots"></span><span class="price">12 €</span></div><p>Mascarpone, café de torréfaction, cacao amer.</p></div>
+        <div class="dish"><div class="row"><span class="name">Panna cotta</span><span class="dots"></span><span class="price">11 €</span></div><p>Vanille de Madagascar, coulis de fruits rouges.</p></div>
+        <div class="dish"><div class="row"><span class="name">Affogato</span><span class="dots"></span><span class="price">10 €</span></div><p>Glace fior di latte, espresso, amaretti.</p></div>
+      </div>
+    </div>
+    <p class="note">Plats et prix fictifs, présentés à titre d'exemple pour ce projet de démonstration.</p>
+  </div>
+</section>
+
+<section id="galerie">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rule"></div>
+      <p class="eyebrow">Galerie</p>
+      <h2>L'esprit de la maison</h2>
+    </div>
+    <div class="gallery" role="list">
+      <div class="tile t1" role="listitem"><svg viewBox="0 0 200 140" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M60 100V50A40 40 0 0 1 140 50V100"/><path d="M40 100H160"/><path d="M50 100V125M150 100V125"/><rect x="84" y="68" width="6" height="32"/><rect x="110" y="72" width="6" height="28"/><path class="fl" d="M87 66C83 61 85 57 87 54C89 57 91 61 87 66Z"/><path class="fl" d="M113 70C109 65 111 61 113 58C115 61 117 65 113 70Z"/></svg><span>La salle au soir</span></div>
+      <div class="tile t2" role="listitem"><svg viewBox="0 0 200 140" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><ellipse cx="100" cy="88" rx="56" ry="14"/><path d="M68 84C68 52 132 52 132 84"/><path d="M76 82C78 62 122 62 124 82"/><path d="M85 80C88 70 112 70 115 80"/><path d="M156 30V70M150 30V48M162 30V48M150 48Q156 56 162 48"/></svg><span>Pâtes fraîches</span></div>
+      <div class="tile t3" role="listitem"><svg viewBox="0 0 200 140" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M55 108V62A45 45 0 0 1 145 62V108Z"/><path d="M76 108V72A24 24 0 0 1 124 72V108"/><path class="fl" d="M100 104C88 94 95 82 100 72C105 82 112 94 100 104Z"/></svg><span>Le four à bois</span></div>
+      <div class="tile t4" role="listitem"><svg viewBox="0 0 200 140" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path id="b" d="M0 0h12v26q0 7-3 10v16h-6V36q-3-3-3-10z" transform="translate(44 34)"/><path d="M0 0h12v26q0 7-3 10v16h-6V36q-3-3-3-10z" transform="translate(70 34)"/><path d="M0 0h12v26q0 7-3 10v16h-6V36q-3-3-3-10z" transform="translate(96 34)"/><path d="M0 0h12v26q0 7-3 10v16h-6V36q-3-3-3-10z" transform="translate(122 34)"/><path d="M34 90H166"/></svg><span>La cave</span></div>
+      <div class="tile t5" role="listitem"><svg viewBox="0 0 200 140" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M78 38H122L100 70Z"/><path d="M100 70V100M86 100H114"/><circle cx="106" cy="47" r="3"/><path d="M0 0h12v26q0 7-3 10v16h-6V36q-3-3-3-10z" transform="translate(40 44)"/><path d="M0 0h12v26q0 7-3 10v16h-6V36q-3-3-3-10z" transform="translate(148 44)"/><path d="M30 100H170"/></svg><span>Le bar</span></div>
+      <div class="tile t6" role="listitem"><svg viewBox="0 0 200 140" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M60 72H140V100H60Z"/><path d="M60 82H140M60 91H140"/><path d="M70 66l2-2M90 65l2-2M112 66l2-2M128 65l2-2"/><path d="M50 104H150"/><ellipse class="fl" cx="100" cy="62" rx="5" ry="3"/></svg><span>Les desserts</span></div>
+    </div>
+    <p class="gnote">Illustrations originales créées pour la démonstration. De vraies photographies libres de droits pourront les remplacer.</p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rule"></div>
+      <p class="eyebrow">Contact</p>
+      <h2>Réserver une table</h2>
+    </div>
+    <div class="cgrid">
+      <div class="info">
+        <dl>
+          <div><dt>Adresse</dt><dd>12 via dei Sogni<br>Adresse fictive, ville imaginaire</dd></div>
+          <div><dt>Horaires</dt><dd>Mardi au dimanche, 19h00 à 23h00<br>Fermé le lundi</dd></div>
+          <div><dt>Téléphone</dt><dd>01 00 00 00 00 (numéro fictif)</dd></div>
+          <div><dt>E-mail</dt><dd>contact@casa-vittoria.exemple</dd></div>
+        </dl>
+      </div>
+      <form id="resa" novalidate>
+        <label for="nom">Nom<input id="nom" name="nom" type="text" autocomplete="name" placeholder="Votre nom"></label>
+        <div class="two">
+          <label for="date">Date<input id="date" name="date" type="date"></label>
+          <label for="pers">Convives
+            <select id="pers" name="pers">
+              <option>2 personnes</option><option>3 personnes</option><option>4 personnes</option><option>5 personnes</option><option>6 personnes</option>
+            </select>
+          </label>
+        </div>
+        <button class="btn" type="submit" style="margin-top:6px">Envoyer la demande</button>
+        <p class="ok" id="msg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="brand">CASA VITTORIA</span>
+    <p>Restaurant fictif &middot; Site de démonstration, aucune activité réelle.</p>
+    <p>Conçu par NOTTURA &middot; Le digital, avec distinction.</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('resa').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var n = document.getElementById('nom').value.trim();
+  document.getElementById('msg').textContent =
+    'Merci' + (n ? ' ' + n : '') + '. Ceci est une démonstration : aucune réservation n’a été enregistrée.';
+});
+</script>
