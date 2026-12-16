@@ -1,0 +1,257 @@
+<title>Nottura</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Site d'une agence de création de sites web haut de gamme, Nottura. Présente le portfolio de trois sites de démonstration, deux formules de site (Vitrine et Complet) avec tarifs, la méthode de travail et un contact. Noir, argent, crème et touches d'or, inspiration luxe italien.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italiana&family=Hanken+Grotesk:wght@300;400;500&display=swap">
+<style>
+/* Concept : une maison de luxe discrète. Le nom en lettres argentées très espacées, de grands blancs noirs, filets fins, un seul accent doré. */
+:root {
+  --bg: #08080a;
+  --bg-2: #0f0f12;
+  --silver: #cfd2d6;
+  --silver-hi: #eceef0;
+  --cream: #efe6d4;
+  --mute: #8d9096;
+  --gold: #b99a5b;
+  --line: rgba(207, 210, 214, .16);
+  --display: "Italiana", "Didot", "Times New Roman", serif;
+  --sans: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--silver); font-family: var(--sans); font-weight: 300; font-size: 17px; line-height: 1.75; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.wrap { width: 100%; max-width: 1080px; margin: 0 auto;
+  padding-left: max(22px, env(safe-area-inset-left, 0px));
+  padding-right: max(22px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; line-height: 1.1; text-wrap: balance; color: var(--silver-hi); }
+p { margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+.cap { font-size: .7rem; letter-spacing: .38em; text-transform: uppercase; color: var(--gold); font-weight: 500; }
+
+header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: rgba(8,8,10,.92); border-bottom: 1px solid var(--line); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); background: var(--bg); z-index: 30; }
+header.top .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 26px; padding-block: 18px; }
+.logo { font-family: var(--display); font-size: 1.5rem; letter-spacing: .5em; text-transform: uppercase; color: var(--silver-hi); text-decoration: none; padding-left: .5em; }
+header.top nav { display: flex; flex-wrap: wrap; gap: 4px 26px; }
+header.top nav a { font-size: .7rem; letter-spacing: .26em; text-transform: uppercase; text-decoration: none; color: var(--mute); }
+header.top nav a:hover { color: var(--silver-hi); }
+
+.hero { padding-block: clamp(90px, 18vw, 220px); text-align: center; }
+.hero .mark { font-family: var(--display); font-size: clamp(2.7rem, 13vw, 8.5rem); letter-spacing: .38em; padding-left: .38em; text-transform: uppercase; line-height: 1;
+  background: linear-gradient(180deg, #f4f5f7 0%, #b9bcc2 55%, #8a8d93 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero .rule { width: 1px; height: 56px; background: var(--gold); margin: 38px auto; }
+.hero p.slogan { font-family: var(--display); font-size: clamp(1.4rem, 3.6vw, 2.1rem); color: var(--cream); }
+.hero p.sub { max-width: 31em; margin: 22px auto 0; color: var(--mute); }
+.go { display: inline-block; margin-top: 42px; font-size: .7rem; letter-spacing: .3em; text-transform: uppercase; text-decoration: none; padding-bottom: 9px; border-bottom: 1px solid var(--gold); color: var(--silver-hi); }
+.go:hover { color: var(--gold); }
+
+section.blk { padding-block: clamp(70px, 10vw, 130px); border-top: 1px solid var(--line); }
+.head { margin-bottom: clamp(36px, 6vw, 64px); max-width: 38em; }
+.head h2 { font-size: clamp(2.2rem, 5.6vw, 3.6rem); margin-top: 16px; }
+.head p { color: var(--mute); margin-top: 16px; }
+
+.work { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.work > * { min-width: 0; }
+.card { display: flex; flex-direction: column; text-decoration: none; border: 1px solid var(--line); background: var(--bg-2); transition: border-color .25s; }
+.card:hover { border-color: var(--gold); }
+.swatch { aspect-ratio: 4 / 3; width: 100%; display: grid; place-items: center; text-align: center; padding: 16px; }
+.swatch b { font-weight: 400; line-height: 1.1; }
+.s1 { background: #0e0c0a; color: #f1e8d6; box-shadow: inset 0 -3px 0 #b8844a; }
+.s1 b { font-family: var(--display); font-size: 1.75rem; letter-spacing: .24em; text-transform: uppercase; padding-left: .24em; }
+.s2 { background: #ebe9e3; color: #131312; box-shadow: inset 0 -3px 0 #b8341d; }
+.s2 b { font-family: var(--sans); font-weight: 500; font-size: 1.55rem; letter-spacing: -.02em; }
+.s3 { background: #0f0a0c; color: #efe7da; box-shadow: inset 0 -3px 0 #c8a45c; }
+.s3 b { font-family: var(--display); font-size: 1.6rem; letter-spacing: .22em; text-transform: uppercase; padding-left: .22em; }
+.card .t { padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+.card h3 { font-size: 1.5rem; }
+.card .k { font-size: .66rem; letter-spacing: .26em; text-transform: uppercase; color: var(--gold); margin-bottom: 4px; }
+.card p { color: var(--mute); font-size: .95rem; flex: 1; }
+.card .v { margin-top: 14px; font-size: .68rem; letter-spacing: .26em; text-transform: uppercase; color: var(--silver-hi); }
+.foot { color: var(--mute); font-size: .86rem; margin-top: 26px; }
+
+.offers { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.offers > * { min-width: 0; }
+.offer { border: 1px solid var(--line); padding: clamp(26px, 4vw, 44px); display: flex; flex-direction: column; background: var(--bg-2); }
+.offer.hi { border-color: rgba(185,154,91,.55); }
+.offer h3 { font-size: 2.3rem; }
+.offer .for { color: var(--mute); margin: 8px 0 22px; min-height: 3.4em; }
+.price { font-family: var(--display); font-size: 2.6rem; color: var(--cream); line-height: 1; font-variant-numeric: lining-nums; }
+.price small { display: block; font-family: var(--sans); font-size: .68rem; letter-spacing: .26em; text-transform: uppercase; color: var(--mute); margin-bottom: 10px; }
+.offer ul { list-style: none; padding: 0; margin: 26px 0 28px; border-top: 1px solid var(--line); flex: 1; }
+.offer li { padding: 12px 0 12px 22px; border-bottom: 1px solid var(--line); position: relative; font-size: .98rem; }
+.offer li::before { content: ""; position: absolute; left: 0; top: 1.15em; width: 10px; height: 1px; background: var(--gold); }
+.delay { font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--mute); }
+
+.method { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; list-style: none; padding: 0; margin: 0; }
+.method li { padding: 24px 22px 6px 0; border-top: 1px solid var(--gold); min-width: 0; }
+.method h3 { font-size: 1.5rem; margin-bottom: 10px; }
+.method p { color: var(--mute); font-size: .96rem; }
+
+.about { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(30px, 7vw, 90px); align-items: start; }
+.about > * { min-width: 0; }
+.about h2 { font-size: clamp(2.2rem, 5vw, 3.2rem); margin-top: 16px; }
+.about p { color: var(--mute); }
+.about p + p { margin-top: 16px; }
+.about .big { font-family: var(--display); font-size: clamp(1.4rem, 3vw, 1.9rem); color: var(--cream); line-height: 1.35; margin-bottom: 20px; }
+
+.contact { text-align: center; }
+.contact h2 { font-size: clamp(2.4rem, 7vw, 4.4rem); margin: 16px 0 22px; }
+.contact p.lead { max-width: 30em; margin: 0 auto; color: var(--mute); }
+.mail { display: inline-block; margin-top: 38px; font-family: var(--display); font-size: clamp(1.3rem, 4.5vw, 2rem); color: var(--silver-hi); text-decoration: none; padding-bottom: 8px; border-bottom: 1px solid var(--gold); overflow-wrap: anywhere; }
+.mail:hover { color: var(--gold); }
+.copy { display: block; margin: 18px auto 0; background: none; border: 0; color: var(--mute); font: inherit; font-size: .72rem; letter-spacing: .24em; text-transform: uppercase; cursor: pointer; }
+.copy:hover { color: var(--silver-hi); }
+.social { margin-top: 28px; color: var(--mute); font-size: .95rem; }
+
+footer { border-top: 1px solid var(--line); padding-block: 40px; text-align: center; }
+footer .logo { font-size: 1.1rem; display: inline-block; }
+footer p { color: var(--mute); font-size: .82rem; margin-top: 12px; letter-spacing: .04em; }
+
+@media (max-width: 860px) {
+  .work, .offers, .about { grid-template-columns: 1fr; }
+  .method { grid-template-columns: 1fr 1fr; gap: 22px 22px; }
+  .offer .for { min-height: 0; }
+}
+@media (max-width: 480px) { .method { grid-template-columns: 1fr; } header.top nav { gap: 4px 18px; } }
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#haut">Nottura</a>
+    <nav>
+      <a href="#portfolio">Réalisations</a>
+      <a href="#formules">Formules</a>
+      <a href="#methode">Méthode</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="haut">
+  <div class="hero">
+    <div class="wrap">
+      <h1 class="mark">Nottura</h1>
+      <div class="rule"></div>
+      <p class="slogan">Le digital, avec distinction.</p>
+      <p class="sub">Création de sites web sur mesure pour les restaurants, garages, salons et commerces qui veulent une image à la hauteur de leur travail.</p>
+      <a class="go" href="#portfolio">Voir les réalisations</a>
+    </div>
+  </div>
+
+  <section class="blk" id="portfolio">
+    <div class="wrap">
+      <div class="head">
+        <p class="cap">Réalisations</p>
+        <h2>Trois univers, trois identités</h2>
+        <p>Chaque site est pensé pour son métier : ses couleurs, ses mots, ses informations utiles. Voici trois projets de démonstration, en ligne et consultables.</p>
+      </div>
+      <div class="work">
+        <a class="card" href="https://fwy67m9dm2-bit.github.io/casa-vittoria/" target="_blank" rel="noopener">
+          <div class="swatch s1"><b>Casa Vittoria</b></div>
+          <div class="t"><span class="k">Restaurant</span><h3>Casa Vittoria</h3><p>Une table italienne haut de gamme : carte, galerie, réservation.</p><span class="v">Voir le site</span></div>
+        </a>
+        <a class="card" href="https://fwy67m9dm2-bit.github.io/casa-vittoria/blackline.html" target="_blank" rel="noopener">
+          <div class="swatch s2"><b>Blackline Automotive</b></div>
+          <div class="t"><span class="k">Garage</span><h3>Blackline Automotive</h3><p>Un atelier de mécanique allemande : tarifs clairs et exemple de facture.</p><span class="v">Voir le site</span></div>
+        </a>
+        <a class="card" href="https://fwy67m9dm2-bit.github.io/casa-vittoria/maison.html" target="_blank" rel="noopener">
+          <div class="swatch s3"><b>Maison Élégance</b></div>
+          <div class="t"><span class="k">Salon de coiffure</span><h3>Maison Élégance</h3><p>Un salon de luxe : tarifs par longueur et agenda de créneaux.</p><span class="v">Voir le site</span></div>
+        </a>
+      </div>
+      <p class="foot">Les trois entreprises sont fictives et servent de démonstration.</p>
+    </div>
+  </section>
+
+  <section class="blk" id="formules">
+    <div class="wrap">
+      <div class="head">
+        <p class="cap">Formules</p>
+        <h2>Deux façons de commencer</h2>
+        <p>Un prix annoncé avant le début du travail, et le même à la fin. Le devis est écrit et validé par vous.</p>
+      </div>
+      <div class="offers">
+        <div class="offer">
+          <h3>Vitrine</h3>
+          <p class="for">Une page claire qui présente votre activité et donne envie de vous contacter.</p>
+          <div class="price"><small>À partir de</small>180 €</div>
+          <ul>
+            <li>Une page élégante, adaptée au téléphone</li>
+            <li>Vos horaires, votre adresse, vos coordonnées</li>
+            <li>Vos services et vos tarifs</li>
+            <li>Mise en ligne et hébergement gratuit</li>
+            <li>Une série de retouches après livraison</li>
+          </ul>
+          <p class="delay">Livraison en 5 à 7 jours</p>
+        </div>
+        <div class="offer hi">
+          <h3>Complet</h3>
+          <p class="for">Un site de plusieurs rubriques pour une activité qui veut tout présenter.</p>
+          <div class="price"><small>À partir de</small>430 €</div>
+          <ul>
+            <li>Jusqu'à cinq rubriques sur mesure</li>
+            <li>Galerie, équipe, carte ou tarifs détaillés</li>
+            <li>Formulaire de contact ou de rendez-vous</li>
+            <li>Mise en ligne et hébergement gratuit</li>
+            <li>Un mois de modifications offertes</li>
+          </ul>
+          <p class="delay">Livraison en 2 à 3 semaines</p>
+        </div>
+      </div>
+      <p class="foot">Un nom de domaine personnalisé est possible en option. Il est facturé par le registrar, autour de 10 € par an, à la charge du client.</p>
+    </div>
+  </section>
+
+  <section class="blk" id="methode">
+    <div class="wrap">
+      <div class="head"><p class="cap">Méthode</p><h2>Du premier échange à la mise en ligne</h2></div>
+      <ol class="method">
+        <li><h3>Échange</h3><p>Nous parlons de votre activité, de vos clients et de ce que vous voulez montrer.</p></li>
+        <li><h3>Maquette</h3><p>Vous voyez votre site avant la mise en ligne et demandez les changements.</p></li>
+        <li><h3>Validation</h3><p>Textes, photos, tarifs : tout est relu avec vous avant de publier.</p></li>
+        <li><h3>Mise en ligne</h3><p>Votre site est publié et je reste disponible pour les premières retouches.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="blk" id="agence">
+    <div class="wrap about">
+      <div>
+        <p class="cap">L'agence</p>
+        <h2>Un seul interlocuteur, du début à la fin</h2>
+      </div>
+      <div>
+        <p class="big">Nottura est une jeune agence indépendante, avec une idée simple : un site soigné ne devrait pas être réservé aux grandes enseignes.</p>
+        <p>Je conçois chaque site moi-même, avec des outils modernes pour aller vite et garder le temps de soigner les détails. Vous parlez toujours à la même personne, qui connaît votre projet.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk contact" id="contact">
+    <div class="wrap">
+      <p class="cap">Contact</p>
+      <h2>Parlons de votre site</h2>
+      <p class="lead">Écrivez-moi quelques lignes sur votre activité. Je vous réponds sous deux jours avec une première proposition.</p>
+      <a class="mail" id="mail" href="mailto:nottura33@gmail.com">nottura33@gmail.com</a>
+      <button class="copy" id="copy" type="button">Copier l'adresse</button>
+      <p class="social">Instagram : @nottura (à venir)</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#haut">Nottura</a>
+    <p>Le digital, avec distinction.</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var b = this, t = document.getElementById('mail').textContent;
+  function ok() { b.textContent = 'Adresse copiée'; }
+  try { navigator.clipboard.writeText(t).then(ok, function () {}); } catch (e) {}
+});
+</script>

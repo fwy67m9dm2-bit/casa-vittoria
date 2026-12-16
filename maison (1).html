@@ -1,0 +1,255 @@
+<title>Maison Élégance</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Site vitrine d'un salon de coiffure de luxe fictif, Maison Élégance. Tarifs par longueur de cheveux, équipe, choix d'un créneau de rendez-vous dans un agenda et formulaire de démonstration. Noir bordeaux, or champagne, titres en Bodoni. Projet de démonstration du portfolio NOTTURA.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=Instrument+Sans:wght@400;500&display=swap">
+<style>
+/* Concept : une maison de couture. Titres Bodoni très contrastés, filets d'or fins, symétrie au centre, tarifs par longueur de cheveux, agenda de créneaux. */
+:root {
+  --bg: #0f0a0c;
+  --bg-2: #170f12;
+  --ivory: #efe7da;
+  --mute: #a89d90;
+  --gold: #c8a45c;
+  --gold-2: #e0c68c;
+  --wine: #5b1f2c;
+  --line: rgba(200, 164, 92, .32);
+  --serif: "Bodoni Moda", "Didot", "Times New Roman", serif;
+  --sans: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--ivory); font-family: var(--sans); font-size: 17px; line-height: 1.7; font-weight: 400; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.wrap { width: 100%; max-width: 1080px; margin: 0 auto;
+  padding-left: max(22px, env(safe-area-inset-left, 0px));
+  padding-right: max(22px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; margin: 0; line-height: 1.08; text-wrap: balance; }
+p { margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--gold-2); outline-offset: 3px; }
+.cap { font-size: .72rem; letter-spacing: .34em; text-transform: uppercase; color: var(--gold); font-weight: 500; }
+
+.demo { background: var(--wine); color: var(--ivory); text-align: center; font-size: .78rem; letter-spacing: .05em; }
+.demo .wrap { padding-block: 8px; }
+
+header.top { text-align: center; padding-block: 30px 22px; border-bottom: 1px solid var(--line); }
+.brand { display: inline-flex; align-items: center; gap: 22px; text-decoration: none; font-family: var(--serif); font-size: clamp(1.15rem, 3.4vw, 1.7rem); letter-spacing: .3em; text-transform: uppercase; }
+.brand::before, .brand::after { content: ""; width: clamp(24px, 8vw, 90px); height: 1px; background: var(--gold); }
+header.top nav { margin-top: 16px; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 30px; }
+header.top nav a { text-decoration: none; font-size: .74rem; letter-spacing: .26em; text-transform: uppercase; color: var(--mute); }
+header.top nav a:hover { color: var(--gold-2); }
+
+.hero { padding-block: clamp(56px, 10vw, 120px); }
+.hero .wrap { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(32px, 7vw, 90px); align-items: center; }
+.hero .wrap > * { min-width: 0; }
+.hero h1 { font-size: clamp(3rem, 9vw, 6.4rem); font-weight: 400; letter-spacing: -.01em; margin: 22px 0 26px; }
+.hero h1 i { color: var(--gold-2); font-weight: 400; }
+.hero p.lead { max-width: 28em; color: var(--mute); font-size: 1.05rem; }
+.link { display: inline-block; margin-top: 34px; font-size: .74rem; letter-spacing: .28em; text-transform: uppercase; text-decoration: none; padding-bottom: 8px; border-bottom: 1px solid var(--gold); }
+.link:hover { color: var(--gold-2); border-color: var(--gold-2); }
+.panel { aspect-ratio: 3 / 4; width: 100%; max-width: 100%; border: 1px solid var(--line); position: relative; display: grid; place-items: center; background: var(--bg-2); }
+.panel::before { content: ""; position: absolute; inset: 14px; border: 1px solid rgba(200,164,92,.18); }
+.panel b { font-family: var(--serif); font-weight: 400; font-size: clamp(5rem, 16vw, 10rem); line-height: 1; color: transparent; -webkit-text-stroke: 1px var(--gold); letter-spacing: -.04em; }
+.panel span { position: absolute; bottom: 26px; left: 0; right: 0; text-align: center; font-size: .68rem; letter-spacing: .34em; text-transform: uppercase; color: var(--mute); }
+
+section.blk { padding-block: clamp(60px, 9vw, 110px); border-top: 1px solid var(--line); }
+.head { text-align: center; margin-bottom: clamp(36px, 6vw, 60px); }
+.head h2 { font-size: clamp(2.2rem, 6vw, 3.6rem); margin-top: 14px; }
+.head p { color: var(--mute); max-width: 34em; margin: 16px auto 0; }
+
+.about { max-width: 700px; margin: 0 auto; text-align: center; font-family: var(--serif); font-size: clamp(1.35rem, 3.2vw, 1.9rem); line-height: 1.5; font-weight: 400; }
+.about i { color: var(--gold-2); }
+.about-sub { max-width: 34em; margin: 26px auto 0; text-align: center; color: var(--mute); font-size: 1rem; }
+
+.scroll { overflow-x: auto; }
+table.tarif { width: 100%; border-collapse: collapse; min-width: 520px; }
+.tarif th { font-weight: 500; font-size: .7rem; letter-spacing: .26em; text-transform: uppercase; color: var(--gold); text-align: right; padding: 0 0 14px 16px; border-bottom: 1px solid var(--gold); }
+.tarif th:first-child { text-align: left; padding-left: 0; }
+.tarif td { padding: 20px 0 20px 16px; border-bottom: 1px solid rgba(239,231,218,.12); text-align: right; font-family: var(--serif); font-size: 1.2rem; font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+.tarif td:first-child { text-align: left; padding-left: 0; white-space: normal; font-size: 1.4rem; }
+.tarif td:first-child small { display: block; font-family: var(--sans); font-size: .86rem; color: var(--mute); margin-top: 3px; }
+.foot { text-align: center; color: var(--mute); font-size: .86rem; margin-top: 24px; }
+
+.team { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+.team > * { text-align: center; padding-top: 22px; border-top: 1px solid var(--gold); min-width: 0; }
+.team h3 { font-size: 1.7rem; }
+.team .role { font-size: .7rem; letter-spacing: .28em; text-transform: uppercase; color: var(--gold); margin: 8px 0 12px; }
+.team p { color: var(--mute); font-size: .98rem; }
+
+.agenda { max-width: 760px; margin: 0 auto; }
+.day { display: grid; grid-template-columns: 120px 1fr; gap: 10px 20px; align-items: center; padding-block: 14px; border-bottom: 1px solid rgba(239,231,218,.12); }
+.day > * { min-width: 0; }
+.day span.d { font-family: var(--serif); font-size: 1.3rem; }
+.slots { display: flex; flex-wrap: wrap; gap: 8px; }
+.slot { font: inherit; font-size: .92rem; letter-spacing: .05em; padding: 9px 16px; background: transparent; color: var(--ivory); border: 1px solid var(--line); cursor: pointer; border-radius: 0; min-width: 76px; }
+.slot:hover:not(:disabled) { border-color: var(--gold-2); }
+.slot[aria-pressed="true"] { background: var(--gold); color: #1a1208; border-color: var(--gold); }
+.slot:disabled { color: rgba(239,231,218,.28); text-decoration: line-through; cursor: not-allowed; border-color: rgba(239,231,218,.1); }
+.chosen { text-align: center; margin: 26px 0 8px; min-height: 1.7em; font-family: var(--serif); font-size: 1.25rem; color: var(--gold-2); font-style: italic; }
+form { max-width: 520px; margin: 24px auto 0; display: grid; gap: 16px; }
+label { display: grid; gap: 6px; font-size: .7rem; letter-spacing: .26em; text-transform: uppercase; color: var(--mute); }
+input, select { width: 100%; font: inherit; font-size: 1rem; text-transform: none; letter-spacing: 0; background: var(--bg-2); color: var(--ivory); border: 1px solid var(--line); border-radius: 0; padding: 13px 14px; }
+button.send { font: inherit; font-size: .74rem; letter-spacing: .28em; text-transform: uppercase; font-weight: 500; background: transparent; color: var(--ivory); border: 1px solid var(--gold); padding: 16px 26px; cursor: pointer; justify-self: center; }
+button.send:hover { background: var(--gold); color: #1a1208; }
+.msg { text-align: center; min-height: 1.7em; color: var(--gold-2); font-family: var(--serif); font-style: italic; }
+
+.contact { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; text-align: center; margin-top: 70px; padding-top: 40px; border-top: 1px solid var(--line); }
+.contact > * { min-width: 0; }
+.contact h3 { font-family: var(--sans); font-size: .7rem; letter-spacing: .28em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-bottom: 8px; }
+.contact p { color: var(--ivory); font-size: .98rem; }
+
+footer { border-top: 1px solid var(--line); padding-block: 36px; text-align: center; color: var(--mute); font-size: .84rem; }
+footer .brand { font-size: 1rem; margin-bottom: 14px; color: var(--ivory); }
+footer p + p { margin-top: 4px; }
+
+@media (max-width: 800px) {
+  .hero .wrap { grid-template-columns: 1fr; }
+  .panel { aspect-ratio: 5 / 4; }
+  .team, .contact { grid-template-columns: 1fr; }
+  .day { grid-template-columns: 1fr; gap: 8px; }
+}
+</style>
+
+<div class="demo"><div class="wrap">Projet de démonstration : salon fictif créé par NOTTURA. Aucun rendez-vous réel.</div></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#haut">Maison Élégance</a>
+    <nav>
+      <a href="#maison">La maison</a>
+      <a href="#tarifs">Tarifs</a>
+      <a href="#equipe">L'équipe</a>
+      <a href="#rdv">Rendez-vous</a>
+    </nav>
+  </div>
+</header>
+
+<main id="haut">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="cap">Salon de coiffure &middot; Depuis 2009</p>
+        <h1>L'art de <i>sublimer</i> vos cheveux.</h1>
+        <p class="lead">Coupe, couleur et coiffure de cérémonie, dans un salon de sept fauteuils où personne ne vous presse. Sur rendez-vous uniquement.</p>
+        <a class="link" href="#rdv">Choisir un créneau</a>
+      </div>
+      <div class="panel" role="img" aria-label="Monogramme de la maison, les lettres M et E"><b>ME</b><span>Maison Élégance</span></div>
+    </div>
+  </div>
+
+  <section class="blk" id="maison">
+    <div class="wrap">
+      <p class="about">Camille Vasseur a ouvert la maison en 2009 avec une idée simple : <i>on prend le temps</i>. Une consultation avant chaque coloration, une coupe pensée pour votre visage et la façon dont vous vivez vos cheveux.</p>
+      <p class="about-sub">Sept fauteuils, un bac à shampoing en marbre, des colorations sans ammoniaque et trois coiffeurs qui travaillent ensemble depuis plus de dix ans.</p>
+    </div>
+  </section>
+
+  <section class="blk" id="tarifs">
+    <div class="wrap">
+      <div class="head">
+        <p class="cap">Tarifs</p>
+        <h2>Selon la longueur de vos cheveux</h2>
+        <p>La consultation est offerte avant toute couleur. Nous confirmons le prix exact avant de commencer.</p>
+      </div>
+      <div class="scroll">
+        <table class="tarif">
+          <thead><tr><th>Prestation</th><th>Courts</th><th>Mi-longs</th><th>Longs</th></tr></thead>
+          <tbody>
+            <tr><td>Coupe<small>Shampoing et coiffage compris</small></td><td>58 €</td><td>72 €</td><td>86 €</td></tr>
+            <tr><td>Brushing</td><td>35 €</td><td>42 €</td><td>52 €</td></tr>
+            <tr><td>Couleur<small>Sans ammoniaque, racines ou longueurs</small></td><td>78 €</td><td>96 €</td><td>118 €</td></tr>
+            <tr><td>Balayage<small>Technique à main levée</small></td><td>140 €</td><td>180 €</td><td>230 €</td></tr>
+            <tr><td>Soin à la kératine</td><td>90 €</td><td>120 €</td><td>150 €</td></tr>
+            <tr><td>Coiffure de mariée<small>Essai inclus, à partir de</small></td><td colspan="3" style="text-align:right">250 €</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="foot">Tarifs fictifs, donnés à titre d'exemple pour ce projet de démonstration.</p>
+    </div>
+  </section>
+
+  <section class="blk" id="equipe">
+    <div class="wrap">
+      <div class="head"><p class="cap">L'équipe</p><h2>Trois mains, une même exigence</h2></div>
+      <div class="team">
+        <div><h3>Camille Vasseur</h3><div class="role">Fondatrice et coloriste</div><p>Formée à Paris puis à Milan. Elle réalise elle-même chaque balayage et chaque blond.</p></div>
+        <div><h3>Léa Marchetti</h3><div class="role">Coupe et brushing</div><p>Elle travaille au ciseau, cheveux secs, pour voir comment la coupe tombera chez vous.</p></div>
+        <div><h3>Hugo Lambert</h3><div class="role">Chignons et mariages</div><p>Il prépare les coiffures de cérémonie et fait toujours un essai deux semaines avant.</p></div>
+      </div>
+      <p class="foot">Personnes fictives, créées pour ce projet de démonstration.</p>
+    </div>
+  </section>
+
+  <section class="blk" id="rdv">
+    <div class="wrap">
+      <div class="head"><p class="cap">Rendez-vous</p><h2>Choisissez votre créneau</h2><p>Créneaux de la semaine. Les horaires barrés sont déjà pris.</p></div>
+      <div class="agenda" id="agenda"></div>
+      <p class="chosen" id="chosen" aria-live="polite"></p>
+      <form id="form" novalidate>
+        <label for="nom">Nom<input id="nom" name="nom" type="text" autocomplete="name"></label>
+        <label for="svc">Prestation
+          <select id="svc" name="svc"><option>Coupe</option><option>Brushing</option><option>Couleur</option><option>Balayage</option><option>Soin à la kératine</option><option>Coiffure de mariée</option></select>
+        </label>
+        <button class="send" type="submit">Demander ce créneau</button>
+        <p class="msg" id="msg" role="status"></p>
+      </form>
+      <div class="contact">
+        <div><h3>Adresse</h3><p>14 rue des Élégantes<br>Adresse fictive, ville imaginaire</p></div>
+        <div><h3>Horaires</h3><p>Mardi au vendredi, 9h30 à 19h<br>Samedi, 9h à 17h<br>Fermé dimanche et lundi</p></div>
+        <div><h3>Contact</h3><p>01 00 00 00 00 (numéro fictif)<br>contact@maison-elegance.exemple</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#haut">Maison Élégance</a>
+    <p>Salon fictif. Site de démonstration, aucune activité réelle.</p>
+    <p>Conçu par NOTTURA. Le digital, avec distinction.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var days = [
+    ['Mardi',    ['10:00', '11:30', '14:00', '15:30', '17:00'], ['11:30', '15:30']],
+    ['Mercredi', ['10:00', '11:30', '14:00', '15:30', '17:00'], ['10:00', '14:00', '17:00']],
+    ['Jeudi',    ['10:00', '11:30', '14:00', '15:30', '17:00'], ['10:00', '11:30', '14:00', '15:30']],
+    ['Vendredi', ['10:00', '11:30', '14:00', '15:30', '17:00'], ['17:00']],
+    ['Samedi',   ['09:30', '11:00', '12:30', '14:00', '15:30'], ['09:30', '11:00', '12:30']]
+  ];
+  var agenda = document.getElementById('agenda');
+  var chosen = document.getElementById('chosen');
+  var current = null;
+
+  days.forEach(function (d) {
+    var row = document.createElement('div'); row.className = 'day';
+    var label = document.createElement('span'); label.className = 'd'; label.textContent = d[0];
+    var box = document.createElement('div'); box.className = 'slots';
+    d[1].forEach(function (t) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'slot'; b.textContent = t;
+      b.setAttribute('aria-pressed', 'false');
+      if (d[2].indexOf(t) !== -1) { b.disabled = true; b.setAttribute('aria-label', d[0] + ' ' + t + ', complet'); }
+      b.addEventListener('click', function () {
+        agenda.querySelectorAll('.slot').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+        b.setAttribute('aria-pressed', 'true');
+        current = d[0] + ' à ' + t;
+        chosen.textContent = 'Créneau choisi : ' + current;
+      });
+      box.appendChild(b);
+    });
+    row.appendChild(label); row.appendChild(box); agenda.appendChild(row);
+  });
+
+  document.getElementById('form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var n = document.getElementById('nom').value.trim();
+    var m = document.getElementById('msg');
+    if (!current) { m.textContent = 'Choisissez d’abord un créneau dans l’agenda.'; return; }
+    m.textContent = 'Merci' + (n ? ' ' + n : '') + '. Ceci est une démonstration : le créneau ' + current.toLowerCase() + ' n’a pas été réservé.';
+  });
+})();
+</script>
